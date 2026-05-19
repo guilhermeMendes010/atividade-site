@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vestido a Quebrada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <div class="logo-icon">Q</div>
+      <span>Vestido a Quebrada</span>
+    </div>
+    <button id="openCart" class="cart-btn">Carrinho (<span id="cartCount">0</span>)</button>
+  </header>
+
+  <main>
+    <aside class="sidebar">
+      <div class="sidebar-title">Categorias</div>
+      <button class="nav-item active" data-filter="all">Todos</button>
+      <button class="nav-item" data-filter="camiseta">Camisetas</button>
+      <button class="nav-item" data-filter="moletom">Moletons</button>
+      <button class="nav-item" data-filter="acessorio">Acessorios</button>
+    </aside>
+
+    <section class="content">
+      <section class="hero">
+        <h1>Estilo de rua, vitrine de loja</h1>
+        <p>Roupas descoladas da Nike, Adidas e Puma com visual limpo de catalogo.</p>
+      </section>
+
+      <section class="products-section">
+        <h2>Produtos em destaque</h2>
+        <div class="products-grid" id="productGrid">
+          <article class="product-card" data-category="camiseta" data-name="Camiseta Nike Sportswear M90" data-price="149">
+            <div class="product-image"><img src="https://static.nike.com/a/images/t_default/0adf2e6a-b7a5-465d-8db5-7185a8f52d6c/M+NSW+TEE+M90+OC+HBR.png" alt="Camiseta Nike" /></div>
+            <div class="product-info"><h3>Camiseta Nike Sportswear M90</h3><p class="product-description">Camiseta de algodao com caimento amplo e visual street para uso diario.</p><p class="product-price">R$ 149</p><button class="buy-btn">Comprar</button></div>
+          </article>
+
+          <article class="product-card" data-category="moletom" data-name="Jaqueta Adidas Firebird" data-price="279">
+            <div class="product-image"><img src="https://assets.adidas.com/images/w_600,f_auto,q_auto/6fa1294f452f424cbf6ccf9eb66bf08f_9366/Adicolor_Classics_Firebird_Track_Top_Black_IJ7058_01_laydown.jpg" alt="Jaqueta Adidas" /></div>
+            <div class="product-info"><h3>Jaqueta Adidas Firebird</h3><p class="product-description">Jaqueta track com zip frontal, modelagem classica e vibe retro esportiva.</p><p class="product-price">R$ 279</p><button class="buy-btn">Comprar</button></div>
+          </article>
+
+          <article class="product-card" data-category="acessorio" data-name="Mochila Puma Phase" data-price="199">
+            <div class="product-image"><img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_1000,h_1000/global/090699/01/fnd/PNA/fmt/png/PUMA-Phase-Backpack" alt="Mochila Puma" /></div>
+            <div class="product-info"><h3>Mochila Puma Phase</h3><p class="product-description">Mochila casual com compartimento principal amplo e bolso frontal com zip.</p><p class="product-price">R$ 199</p><button class="buy-btn">Comprar</button></div>
+          </article>
+
+          <article class="product-card" data-category="camiseta" data-name="Camiseta Adidas Trefoil" data-price="139">
+            <div class="product-image"><img src="https://assets.adidas.com/images/w_600,f_auto,q_auto/34a27d7f8a934ee2b1bc2d80d2378d45_9366/Trefoil_Essentials_Tee_Black_JW0971_01_laydown.jpg" alt="Camiseta Adidas" /></div>
+            <div class="product-info"><h3>Camiseta Adidas Trefoil</h3><p class="product-description">Camiseta adidas com logo Trefoil frontal e acabamento macio para o dia a dia.</p><p class="product-price">R$ 139</p><button class="buy-btn">Comprar</button></div>
+          </article>
+
+          <article class="product-card" data-category="moletom" data-name="Moletom Nike Club Fleece" data-price="329">
+            <div class="product-image"><img src="https://static.nike.com/a/images/t_default/4a4fd986-2d6f-4be3-970f-f4e748fa6d72/M+NSW+CLUB+FLC+PO+HDY.png" alt="Moletom Nike" /></div>
+            <div class="product-info"><h3>Moletom Nike Club Fleece</h3><p class="product-description">Moletom com capuz e bolso canguru, tecido fleece macio e quente.</p><p class="product-price">R$ 329</p><button class="buy-btn">Comprar</button></div>
+          </article>
+
+          <article class="product-card" data-category="acessorio" data-name="Bone Puma Metal Cat" data-price="119">
+            <div class="product-image"><img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_1000,h_1000/global/021269/01/fnd/PNA/fmt/png/Metal-Cat-Cap" alt="Bone Puma" /></div>
+            <div class="product-info"><h3>Bone Puma Metal Cat</h3><p class="product-description">Bone de aba curva com ajuste traseiro e logo metalico frontal.</p><p class="product-price">R$ 119</p><button class="buy-btn">Comprar</button></div>
+          </article>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <aside id="cartPanel" class="cart-panel">
+    <div class="cart-header"><h3>Seu Carrinho</h3><button id="closeCart" class="close-cart">X</button></div>
+    <ul id="cartItems" class="cart-items"></ul>
+    <div class="cart-footer"><p>Total: <strong id="cartTotal">R$ 0</strong></p></div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
